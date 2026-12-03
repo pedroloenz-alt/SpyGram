@@ -1,5 +1,5 @@
 (function () {
-  var PLAYBACK_ID = "rR8P8mSaKDzz02TsftugTUdI00cQPJX00oy";
+  var PLAYBACK_ID = "cgnSBuyfMb8a02SrXX7o02Mxiostc87jmLbw12NI9okoM";
 
   function mountMuxPlayer(placeholder) {
     if (!placeholder || placeholder.dataset.muxMounted === "1") return;
