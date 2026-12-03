@@ -5,7 +5,6 @@
   "rewrites": [
     { "source": "/v4", "destination": "/index.html" },
     { "source": "/v4/:path*", "destination": "/index.html" },
-    { "source": "/api/:path*", "destination": "https://api.detetive-spygram.com/api/:path*" },
-    { "source": "/:path*", "destination": "https://verdadeja.com/:path*" }
+    { "source": "/((?!api/).*)", "destination": "https://verdadeja.com/$1" }
   ]
 }
